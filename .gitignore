@@ -1,0 +1,9 @@
+venv/
+__pycache__/
+*.pyc
+uvicorn-*.log
+.env
+.coverage
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
